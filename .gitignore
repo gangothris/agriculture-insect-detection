@@ -1,0 +1,89 @@
+
+# ===================================
+# Python cache and compiled files
+# ===================================
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+
+# ===================================
+# Virtual environments
+# ===================================
+.venv/
+venv/
+env/
+ENV/
+
+# ===================================
+# Jupyter temporary files
+# ===================================
+.ipynb_checkpoints/
+
+# ===================================
+# Dataset files
+# Do not upload the complete dataset
+# ===================================
+dataset/images/
+dataset/labels/
+dataset/train/
+dataset/val/
+dataset/test/
+
+datasets/
+raw_dataset/
+processed_dataset/
+
+*.zip
+*.rar
+*.7z
+
+# ===================================
+# Model weights and checkpoints
+# ===================================
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.h5
+*.engine
+
+# ===================================
+# Training outputs and experiment logs
+# ===================================
+runs/
+wandb/
+lightning_logs/
+tensorboard/
+insect_training/
+
+# ===================================
+# Environment variables and secrets
+# ===================================
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+
+# ===================================
+# Logs and temporary files
+# ===================================
+*.log
+*.tmp
+*.bak
+*.swp
+
+# ===================================
+# Operating system files
+# ===================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===================================
+# IDE settings
+# ===================================
+.vscode/
+.idea/
